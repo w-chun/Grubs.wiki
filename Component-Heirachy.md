@@ -1,32 +1,32 @@
 # General
 
 * App
-+ NavBar
-+ MainPage
-+ Footer
+++ NavBar
+++ MainPage
+++ Footer
 
 # Session Form
 * SessionFormContainer
-+ SessionForm
+++ SessionForm
 
 # Business Search
 * BusinessSearchIndexContainer
-+ BusinessSearchIndex
-- BusinessSearchItem
+++ BusinessSearchIndex
++++ BusinessSearchItem
 
 # Business Form
 * BusinessFormContainer
-+ BusinessForm
+++ BusinessForm
 
 # Business Show
 * BusinessShowContainer 
-+ BusinessShow
+++ BusinessShow
 
 # Review Form
 * ReviewFormContainer
-+ ReviewForm
+++ ReviewForm
 
 # Review Show
 * ReviewShowContainer
-+ ReviewShow
+++ ReviewShow
 
