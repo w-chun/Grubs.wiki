@@ -1,0 +1,12 @@
+Welcome to the Grubs wiki!
+
+# Grubs Proposal 
+
+[Grubs Heroku]()
+
++ [MVP list]()
++ [Schema]()
++ [Routes]()
++ [Sample State]()
++ [Component Hierarchy]()
++ [Wireframes]()
