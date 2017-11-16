@@ -7,6 +7,6 @@ Welcome to the Grubs wiki!
 + [MVP list]()
 + [Schema]()
 + [Routes]()
-+ [Sample State]()
++ [Sample State](Sample-State)
 + [Component Hierarchy]()
 + [Wireframes]()
