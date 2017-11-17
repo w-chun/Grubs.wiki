@@ -4,9 +4,9 @@ Welcome to the Grubs wiki!
 
 [Grubs Heroku]()
 
-+ [MVP list]()
-+ [Schema]()
-+ [Routes]()
++ [MVP list](MVP-list)
++ [Schema](Schema)
++ [Routes](Routes)
 + [Sample State](Sample-State)
 + [Component Hierarchy](Component-Hierarchy)
-+ [Wireframes]()
++ [Wireframes](Wireframes)
