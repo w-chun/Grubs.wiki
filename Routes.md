@@ -11,16 +11,16 @@
 
 ## API Endpoints 
 
-`## users`
+## `users`
 + `POST /api/users` - sign up
 
-`## businesses`
+## `businesses`
 + `GET /api/businesses` - returns relevant businesses (filtered by `data/params`)
 + `GET /api/businesses/:id` - returns business 
 + `POST /api/businesses` - creates a business
 + `PATCH /api/businesses/:id` - edit a business
 
-`## reviews`
+## `reviews`
 + `GET /api/reviews` - returns relevant reviews (filtered by `data/params`)
 + `GET /api/reviews/:id` - returns review 
 + `POST /api/review` - creates a review
