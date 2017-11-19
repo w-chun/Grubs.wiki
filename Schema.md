@@ -1,0 +1,31 @@
+# `users`
+| column name       | data type | details                   |
+| `id`              | integer   | not null, primary key     |
+| `username`        | string    | not null, indexed, unique |
+| `email`           | string    | not null, indexed, unique |
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `img_url`         | string    | not null                  |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
+#businesses
+| column name  | data type | details               |
+| `id`         | integer   | not null, primary key |
+| `address`    | string    | not null, indexed     |
+| `city`       | string    | not null, indexed     |
+| `state`      | string    | not null, indexed     |
+| `zipcode`    | integer   | not null, indexed     |
+| `img_url`    | string    | not null              |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
+
+#reviews 
+| column name  | data type | details               |
+| `id`         | integer   | not null, primary key |
+| `body`       | text      | not null,             |
+| `rating`     | integer   | not null,             |
+| `author_id`  | integer   | not null, foreign key |
+| `business_id`| integer   | not null, foreign key |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
