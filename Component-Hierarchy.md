@@ -8,6 +8,10 @@
 * SessionFormContainer
     + SessionForm
 
+# Business Form
+* BusinessFormContainer
+    + BusinessForm
+
 # Business Search
 * BusinessSearchIndexContainer
     + BusinessSearchIndex
@@ -24,7 +28,3 @@
 # Review Show
 * ReviewShowContainer
     + ReviewShow
-
-# User Form
-* UserFormContainer
-    + UserForm
