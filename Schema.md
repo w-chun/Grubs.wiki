@@ -18,6 +18,7 @@
 | `city`       | string    | not null, indexed     |
 | `state`      | string    | not null, indexed     |
 | `zipcode`    | integer   | not null, indexed     |
+| `url`        | string    | not null              |
 | `img_url`    | string    | not null              |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
