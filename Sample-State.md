@@ -52,7 +52,7 @@
   },
   errors: {
     login: ["Invalid Username or Password"],
-    businessform: ["Business name cannot be blank"]
+    reviewform: ["Body cannot be blank"]
   }
   session: {
     id: 8,
