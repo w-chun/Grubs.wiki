@@ -13,10 +13,6 @@
     + BusinessSearchIndex
     + BusinessSearchItem
 
-# Business Form
-* BusinessFormContainer
-    + BusinessForm
-
 # Business Show
 * BusinessShowContainer 
     + BusinessShow
