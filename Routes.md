@@ -5,9 +5,8 @@
 + `/login`
 + `/signup`
 + `/` - homepage
-+ `/businesses/new` - creates a business
++ `/businesses` - business search results page
 + `/businesses/:businessId` - business show page
-+ `/businesses/:businessId/edit` - update a business
 
 ## API Endpoints 
 
@@ -17,8 +16,6 @@
 ## `businesses`
 + `GET /api/businesses` - returns relevant businesses (filtered by `data/params`)
 + `GET /api/businesses/:id` - returns business 
-+ `POST /api/businesses` - creates a business
-+ `PATCH /api/businesses/:id` - edit a business
 
 ## `reviews`
 + `GET /api/reviews` - returns relevant reviews (filtered by `data/params`)
@@ -27,4 +24,6 @@
 + `PATCH /api/review/:id` - edit a review
 + `DELETE /api/review/:id` - remove a review
 
-
+## `session`
++ `POST /api/session` - login user
++ `DELETE /api/session` - logout user 
