@@ -19,7 +19,7 @@
 | `city`       | string    | not null, indexed     |
 | `state`      | string    | not null, indexed     |
 | `zipcode`    | integer   | not null, indexed     |
-| `phone`      | integer   |                       |
+| `phone`      | string    |                       |
 | `url`        | string    | not null              |
 | `img_url`    | string    | not null              |
 | `latitude`   | float     |                       |
