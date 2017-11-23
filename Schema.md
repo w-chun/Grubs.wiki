@@ -6,7 +6,7 @@
 | `email`           | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
-| `img_url`         | string    | not null                  |
+| `img_url`         | string    |                           |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -18,8 +18,11 @@
 | `city`       | string    | not null, indexed     |
 | `state`      | string    | not null, indexed     |
 | `zipcode`    | integer   | not null, indexed     |
+| `phone`      | integer   |                       |
 | `url`        | string    | not null              |
 | `img_url`    | string    | not null              |
+| `latitude`   | float     |                       |
+| `longitude`  | float     |                       |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
