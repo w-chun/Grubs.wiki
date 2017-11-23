@@ -2,7 +2,7 @@ Welcome to the Grubs wiki!
 
 # Grubs Proposal 
 
-[Grubs Heroku]()
+[Grubs Heroku](https://grubs-for-you.herokuapp.com/#/)
 
 + [MVP list](MVP-list)
 + [Schema](Schema)
