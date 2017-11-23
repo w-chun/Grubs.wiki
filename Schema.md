@@ -14,7 +14,7 @@
 | column name  | data type | details               |
 | ------------ | --------- | --------------------- |
 | `id`         | integer   | not null, primary key |
-| `name`       | integer   | not null, primary key |
+| `name`       | string    | not null, indexed     |
 | `address`    | string    | not null, indexed     |
 | `city`       | string    | not null, indexed     |
 | `state`      | string    | not null, indexed     |
